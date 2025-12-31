@@ -1,0 +1,40 @@
+/* style.css */
+
+/* ตัวพื้นหลังและตัวหนังสือ */
+body {
+  font-family: Arial, sans-serif;   /* ตัวหนังสือแบบง่ายอ่านง่าย */
+  background-color: #85d8a1;        /* สีพื้นหลังอ่อน ๆ */
+  text-align: center;               /* จัดข้อความตรงกลาง */
+  padding: 50px;
+}
+
+/* หัวข้อใหญ่ */
+h1 {
+  color: #f9740d;                   /* สีส้มสวย ๆ */
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* ย่อหน้า */
+p {
+  color: #4f493f;                   /* สีน้ำตาลอ่อน */
+  font-size: 20px;
+}
+
+/* ปุ่ม */
+button {
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;                  /* เมาส์เป็นรูปมือเมื่อชี้ */
+  border: none;
+  border-radius: 8px;
+  background-color: #ffcc80;        /* สีส้มอ่อน */
+  transition: 0.3s;                 /* ทำให้เปลี่ยนสีเนียน */
+}
+
+/* ปุ่มเมื่อชี้เมาส์ */
+button:hover {
+  background-color: #ffa726;        /* สีเข้มขึ้นเมื่อชี้ */
+  transform: scale(1.1);            /* ปุ่มใหญ่ขึ้นเล็กน้อย */
+}
